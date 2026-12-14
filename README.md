@@ -8,7 +8,7 @@ Hands-on performance marketer with 15+ years scaling paid acquisition for self-s
 - Launched Microsoft Ads in Oct 2026 with first-in-vertical global approval
 
 **How I work: a one-person marketing team with AI**
-- 14+ AI agents I built with Claude and Gemini run on a schedule: daily P/L, payment, refund, campaign and competitor reports, plus pre-flight checks and weekly account reviews
+- 10 AI agents I built with Claude and Gemini run on a schedule: daily P/L, payment, refund, campaign and competitor reports, plus pre-flight checks and weekly account reviews
 - Everything posts to Slack. Agents propose changes into a decisions queue and I approve each one; nothing touches the ad accounts without my sign-off
 - AI video ads: AI voiceover (Google Chirp TTS), Veo clips and AI imagery, built in code in three formats
 - Ads localised into Japanese, Korean and other languages with AI plus native proofreading
